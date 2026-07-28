@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Stop the Drip is a silly drippy-nose puzzle game for ages 3-6, dreamed up by Aletta and built with her dad, Sean." />
     <meta property="og:title" content="Stop the Drip: Nose Puzzle" />
-    <meta property="og:description" content="A silly preschool logic game with 15 puzzles, 74 real objects, and one ridiculous surprise in every level." />
-    <meta property="og:image" content="https://stopthedrip.io/assets/hero-gameplay.jpg" />
+    <meta property="og:description" content="Pinch, catch, clean, and cause a little chaos across 15 silly logic puzzles for kids." />
+    <meta property="og:image" content="https://stopthedrip.io/assets/gameplay-preview.jpg" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://stopthedrip.io/" />
     <link rel="icon" href="/assets/app-icon.png" />
@@ -17,152 +17,122 @@
     <a class="skip-link" href="#main">Skip to the game</a>
 
     <main id="main">
-      <section class="hero" aria-labelledby="hero-title">
-        <nav class="play-nav" aria-label="Main navigation">
-          <a class="nav-logo" href="#top" aria-label="Stop the Drip home">
-            <img src="/assets/app-icon.png" alt="Stop the Drip" />
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <img class="hero-prop hero-prop-left" src="/assets/objects/lobster-claw-mitt.png" alt="" aria-hidden="true" />
+        <img class="hero-prop hero-prop-right" src="/assets/objects/accordion.png" alt="" aria-hidden="true" />
+
+        <div class="hero-intro">
+          <p class="eyebrow">Dreamed up by Aletta. Built with her dad.</p>
+          <img class="hero-logo" src="/assets/logo.png" alt="Stop the Drip" />
+          <h1 id="hero-title">A drippy-nose puzzle game</h1>
+          <p class="hero-lede">Pick the right real objects to pinch, catch, and clean. Then try the completely wrong one for a very big laugh.</p>
+          <a class="store-button" href="https://apps.apple.com/us/app/stop-the-drip-nose-puzzle/id6791335265" target="_blank" rel="noreferrer" aria-label="Download Stop the Drip on the App Store">
+            <span>Available now for iPhone and iPad</span>
+            <strong>Download on the App Store</strong>
           </a>
-          <div class="nav-links">
-            <a href="#how">How it works</a>
-            <a href="#story">Aletta + Dad</a>
-            <a href="#grown-ups">Grown-up stuff</a>
-          </div>
-        </nav>
-
-        <div class="hero-scrim" aria-hidden="true"></div>
-        <div class="hero-copy">
-          <p class="felt-label">A father-daughter original for iPhone and iPad</p>
-          <h1 id="hero-title">Stop the Drip</h1>
-          <p class="hero-kicker">A drippy-nose puzzle game</p>
-          <p>Pick the right real-world objects. Solve three little jobs. Try the completely wrong thing for ten bonus seconds and a very big laugh.</p>
-          <div class="hero-actions">
-            <a class="store-button" href="https://apps.apple.com/us/app/stop-the-drip-nose-puzzle/id6791335265" target="_blank" rel="noreferrer" aria-label="Download Stop the Drip on the App Store">
-              <span class="store-button-small">Available now</span>
-              <strong>Download on the App Store</strong>
-            </a>
-            <a class="wood-button" href="#how">Meet the ridiculous tools</a>
-          </div>
-          <p class="tiny-trust">One-time purchase. No ads. No subscriptions. No tracking.</p>
+          <p class="trust-line">One-time purchase <span aria-hidden="true">·</span> No ads <span aria-hidden="true">·</span> No subscriptions <span aria-hidden="true">·</span> No tracking</p>
         </div>
 
-        <img class="hero-object hero-object-left" src="/assets/objects/lobster-claw-mitt.png" alt="" aria-hidden="true" />
-        <img class="hero-object hero-object-right" src="/assets/objects/accordion.png" alt="" aria-hidden="true" />
-        <a class="peek-tab" href="#how">What could possibly go wrong?</a>
+        <figure class="gameplay-window">
+          <div class="gameplay-plaque" aria-hidden="true">See the silliness</div>
+          <img class="gameplay-motion" src="/assets/gameplay-preview.gif" alt="Gameplay showing a child solving a Stop the Drip level with silly objects" />
+          <img class="gameplay-still" src="/assets/gameplay-preview.jpg" alt="A Stop the Drip puzzle level with the worried child and a tray of objects" />
+          <figcaption>Actual gameplay. Actual accordion. Questionable accordion timing.</figcaption>
+        </figure>
       </section>
 
-      <section class="question-band" id="how" aria-labelledby="question-title">
-        <div class="question-copy">
-          <p class="felt-label felt-label-red">The whole game begins with one question</p>
-          <h2 id="question-title">How do you stop a nose from dripping?</h2>
-          <p>The answer is a tiny logic puzzle: first stop the drip, then catch the mess, then clean it up. Every level changes the objects, but the silly little plan always makes sense.</p>
+      <section class="logic" aria-labelledby="logic-title">
+        <div class="section-heading">
+          <p class="eyebrow">The entire plan</p>
+          <h2 id="logic-title">Three useful jobs.<br />One ridiculous bonus.</h2>
         </div>
-        <img class="question-character" src="/assets/character-worried.png" alt="The worried Stop the Drip character sitting in a blue chair" loading="lazy" />
-      </section>
 
-      <section class="toolbox" aria-labelledby="toolbox-title">
-        <div class="toolbox-heading">
-          <p class="felt-label">Simple jobs. Increasingly strange equipment.</p>
-          <h2 id="toolbox-title">Pinch. Catch. Clean. Chaos.</h2>
-        </div>
-        <div class="tool-grid">
-          <article class="tool-card tool-red">
-            <span class="tool-number">1</span>
-            <img src="/assets/objects/dinosaur-grabber.png" alt="A green dinosaur grabber" loading="lazy" />
-            <div><h3>Pinch</h3><p>Fingers make sense. A dinosaur grabber also makes sense, somehow.</p></div>
+        <div class="logic-row">
+          <article class="logic-beat">
+            <span class="logic-step">1</span>
+            <img src="/assets/objects/dinosaur-grabber.png" alt="A green dinosaur grabber" />
+            <h3>Pinch</h3>
+            <p>Slow the drip.</p>
           </article>
-          <article class="tool-card tool-blue">
-            <span class="tool-number">2</span>
-            <img src="/assets/objects/canoe.png" alt="A small blue canoe" loading="lazy" />
-            <div><h3>Catch</h3><p>Start with a teacup. Eventually, yes, you will catch a drip in a canoe.</p></div>
+          <article class="logic-beat">
+            <span class="logic-step">2</span>
+            <img src="/assets/objects/canoe.png" alt="A small blue canoe" />
+            <h3>Catch</h3>
+            <p>Catch the drops.</p>
           </article>
-          <article class="tool-card tool-green">
-            <span class="tool-number">3</span>
-            <img src="/assets/objects/cotton-balls.png" alt="A pile of cotton balls" loading="lazy" />
-            <div><h3>Clean</h3><p>Find the right soft, absorbent thing and tidy up every last spot.</p></div>
+          <article class="logic-beat">
+            <span class="logic-step">3</span>
+            <img src="/assets/objects/cotton-balls.png" alt="A pile of cotton balls" />
+            <h3>Clean</h3>
+            <p>Tidy the mess.</p>
           </article>
-          <article class="tool-card tool-yellow">
-            <span class="tool-number">+10</span>
-            <img src="/assets/objects/popcorn-machine.png" alt="A tiny red popcorn machine" loading="lazy" />
-            <div><h3>Chaos</h3><p>It will not help. It will be funny. It adds ten seconds to the clock.</p></div>
+          <article class="logic-beat logic-chaos">
+            <span class="logic-step">+10</span>
+            <img src="/assets/objects/accordion.png" alt="A red toy accordion" />
+            <h3>Chaos</h3>
+            <p>Waste time beautifully.</p>
           </article>
         </div>
       </section>
 
-      <section class="map-section" aria-labelledby="map-title">
-        <div class="map-copy">
-          <p class="felt-label">Fifteen little adventures</p>
-          <h2 id="map-title">A puzzle journey from fingers to lobster claws</h2>
-          <p>Each stop brings a fresh combination of objects, a new bit of logic, and one harmless comic surprise. Across all 15 levels, no object appears twice.</p>
-          <div class="map-stats" aria-label="Game highlights">
-            <span><strong>15</strong> levels</span>
-            <span><strong>74</strong> objects</span>
-            <span><strong>15</strong> silly bonuses</span>
-          </div>
+      <section class="journey" aria-labelledby="journey-title">
+        <div class="journey-copy">
+          <p class="eyebrow">Fifteen little adventures</p>
+          <h2 id="journey-title">Every stop brings a brand-new puzzle</h2>
+          <p>No object appears twice. The solutions grow from fingers and teacups to lobster claws and canoes, but the logic always makes sense.</p>
+          <dl class="journey-facts">
+            <div><dt>15</dt><dd>levels</dd></div>
+            <div><dt>74</dt><dd>objects</dd></div>
+            <div><dt>15</dt><dd>silly bonuses</dd></div>
+          </dl>
         </div>
+
         <figure class="map-frame">
           <img src="/assets/journey-map.jpg" alt="The illustrated Stop the Drip journey map with fifteen puzzle stops" />
+          <figcaption>One very winding route to a dry nose.</figcaption>
         </figure>
-        <img class="map-object map-object-one" src="/assets/objects/whoopee-cushion.png" alt="" aria-hidden="true" loading="lazy" />
-        <img class="map-object map-object-two" src="/assets/objects/top-hat.png" alt="" aria-hidden="true" loading="lazy" />
       </section>
 
-      <section class="story" id="story" aria-labelledby="story-title">
-        <div class="story-characters" aria-hidden="true">
-          <img src="/assets/character-worried.png" alt="" loading="lazy" />
-          <span class="story-arrow">then</span>
-          <img src="/assets/character-relieved.png" alt="" loading="lazy" />
-        </div>
-        <div class="story-copy">
-          <p class="felt-label felt-label-red">Dreamed up by Aletta. Built with Sean.</p>
-          <h2 id="story-title">A side project that got wonderfully out of hand</h2>
-          <p>Stop the Drip began with Aletta imagining a worried character, a silly drip, and a tray full of things that might help. Her dad, Sean, started building. Then came the lobster claw, the canoe, the popcorn machine, the accordion, and many spirited opinions from the game's smallest creative director.</p>
-          <blockquote>Every object had to be real. Every solution had to make sense. Every level also needed something extremely silly.</blockquote>
-          <p>That became the rule for the whole game, and the reason it feels like something only a kid and her dad could have made together.</p>
-        </div>
-      </section>
+      <section class="story" aria-labelledby="story-title">
+        <div class="story-main">
+          <div class="story-characters" aria-label="The worried character becomes happy after the drip is stopped">
+            <img src="/assets/character-worried.png" alt="The worried Stop the Drip character" />
+            <span aria-hidden="true">then</span>
+            <img src="/assets/character-relieved.png" alt="The relieved Stop the Drip character" />
+          </div>
 
-      <section class="object-parade" aria-label="A parade of silly game objects">
-        <p>Actual puzzle equipment:</p>
-        <div class="parade-track">
-          <img src="/assets/objects/teacup.png" alt="Teacup" loading="lazy" />
-          <img src="/assets/objects/lobster-claw-mitt.png" alt="Lobster claw mitt" loading="lazy" />
-          <img src="/assets/objects/accordion.png" alt="Accordion" loading="lazy" />
-          <img src="/assets/objects/canoe.png" alt="Canoe" loading="lazy" />
-          <img src="/assets/objects/popcorn-machine.png" alt="Popcorn machine" loading="lazy" />
-          <img src="/assets/objects/dinosaur-grabber.png" alt="Dinosaur grabber" loading="lazy" />
-          <img src="/assets/objects/whoopee-cushion.png" alt="Whoopee cushion" loading="lazy" />
+          <div class="story-copy">
+            <p class="eyebrow">Aletta had an idea</p>
+            <h2 id="story-title">A side project that got wonderfully out of hand</h2>
+            <p>Stop the Drip began when Aletta imagined a worried character, a silly nose drip, and a tray of things that might help. Her dad, Sean, started building. Then came the lobster claw, the canoe, the popcorn machine, and many spirited opinions from the game's smallest creative director.</p>
+            <blockquote>Every object had to be real. Every solution had to make sense. Every level also needed something extremely silly.</blockquote>
+          </div>
         </div>
-      </section>
 
-      <section class="grown-ups" id="grown-ups" aria-labelledby="grownups-title">
-        <div class="grownup-title">
-          <img src="/assets/app-icon.png" alt="Stop the Drip app icon" loading="lazy" />
-          <div><p class="felt-label">The boring part is pleasantly short</p><h2 id="grownups-title">Grown-ups can relax</h2></div>
-        </div>
-        <div class="trust-list">
+        <div class="grownup-facts" aria-label="Information for grown-ups">
           <div><strong>Buy it once</strong><span>No ads, subscriptions, or in-app purchases.</span></div>
           <div><strong>Works offline</strong><span>No account, internet connection, social features, or tracking.</span></div>
           <div><strong>Made for ages 3-6</strong><span>Clear cause and effect, gentle stakes, and a lot of ridiculousness.</span></div>
         </div>
-        <p class="safety-note">The red nose drip is fantasy cartoon syrup, paint, or slime. Stop the Drip is a pretend puzzle, not medical advice.</p>
-      </section>
 
-      <section class="finale" aria-labelledby="finale-title">
-        <div class="finale-scrim" aria-hidden="true"></div>
-        <div class="finale-copy">
-          <p class="felt-label">Fifteen drips are waiting</p>
-          <h2 id="finale-title">Can your little thinker stop them all?</h2>
-          <p>Stop the Drip is available now on iPhone and iPad.</p>
-          <a class="store-button store-button-large" href="https://apps.apple.com/us/app/stop-the-drip-nose-puzzle/id6791335265" target="_blank" rel="noreferrer" aria-label="Download Stop the Drip on the App Store">
-            <span class="store-button-small">15 silly levels</span>
+        <div class="final-call">
+          <img src="/assets/app-icon.png" alt="" aria-hidden="true" />
+          <div>
+            <p class="eyebrow">Fifteen drips are waiting</p>
+            <h2>Can your little thinker stop them all?</h2>
+          </div>
+          <a class="store-button store-button-final" href="https://apps.apple.com/us/app/stop-the-drip-nose-puzzle/id6791335265" target="_blank" rel="noreferrer" aria-label="Download Stop the Drip on the App Store">
+            <span>15 silly levels</span>
             <strong>Download on the App Store</strong>
           </a>
         </div>
+
+        <p class="safety-note">The nose drip is pretend cartoon syrup, paint, or slime. Stop the Drip is a puzzle game, not medical advice.</p>
       </section>
     </main>
 
     <footer>
-      <a class="footer-logo" href="#top"><img src="/assets/logo.png" alt="Stop the Drip" /></a>
+      <img class="footer-logo" src="/assets/logo.png" alt="Stop the Drip" />
       <p>Made with an unreasonable number of opinions by Aletta and her dad.</p>
       <nav aria-label="Footer navigation">
         <a href="/privacy/">Privacy</a>
